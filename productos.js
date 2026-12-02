@@ -1285,7 +1285,7 @@ window.CATALOGO = {
    "nombre": "GUITARRA ELECTROACÚSTICA TAKAMINE GD30 NEGRA",
    "precio": 2260000,
    "descripcion": "",
-   "imagen": ""
+   "imagen": "img/gd30ceblk.jpg?v=9eff7ae4"
   }
  ]
 };
