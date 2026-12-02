@@ -280,13 +280,13 @@ window.CATALOGO = {
    "imagen": "img/d-rk7.jpg?v=a18b88bc"
   },
   {
-   "id": "D-RK3",
+   "id": "D-RP400",
    "categoria": "Electrónica",
    "marca": "DAIHATSU",
-   "nombre": "RADIO PORTÁTIL AM FM",
-   "precio": 39000,
-   "descripcion": "Radio portátil (funciona con pilas AA) AM FM sintonización analógica",
-   "imagen": "img/d-rk3.jpg?v=0add060c"
+   "nombre": "RADIO AM FM",
+   "precio": 78000,
+   "descripcion": "Radio AM FM - Funciona con 4 pilas \"C\" o a 220V",
+   "imagen": "img/d-rp400.jpg?v=23643d2d"
   },
   {
    "id": "D-RK9",
@@ -298,13 +298,13 @@ window.CATALOGO = {
    "imagen": "img/d-rk9.jpg?v=06158d88"
   },
   {
-   "id": "D-RP400",
+   "id": "D-RK3",
    "categoria": "Electrónica",
    "marca": "DAIHATSU",
-   "nombre": "RADIO AM FM",
-   "precio": 78000,
-   "descripcion": "Radio AM FM - Funciona con 4 pilas \"C\" o a 220V",
-   "imagen": "img/d-rp400.jpg?v=23643d2d"
+   "nombre": "RADIO PORTÁTIL AM FM",
+   "precio": 39000,
+   "descripcion": "Radio portátil (funciona con pilas AA) AM FM sintonización analógica",
+   "imagen": "img/d-rk3.jpg?v=0add060c"
   },
   {
    "id": "D-RP61USB",
@@ -352,15 +352,6 @@ window.CATALOGO = {
    "imagen": "img/fvr-902a.jpg?v=287c3fda"
   },
   {
-   "id": "FVR-1202USB-A",
-   "categoria": "Electrónica",
-   "marca": "FORZA",
-   "nombre": "Estabilizador de tensión 600W con entradas USB",
-   "precio": 98000,
-   "descripcion": "Estabilizador de tensión - Protector de voltaje 1200VA/600W - 6 tomacorrientes y 2 entradas USB 2.4A",
-   "imagen": "img/fvr-1202usb-a.jpg?v=9357dbbf"
-  },
-  {
    "id": "FVR-1202A",
    "categoria": "Electrónica",
    "marca": "FORZA",
@@ -368,6 +359,15 @@ window.CATALOGO = {
    "precio": 80000,
    "descripcion": "Estabilizador de tensión - Protector de voltaje 1200VA/600W 6 tomacorrientes",
    "imagen": "img/fvr-1202a.jpg?v=6e1c0f5d"
+  },
+  {
+   "id": "FVR-1202USB-A",
+   "categoria": "Electrónica",
+   "marca": "FORZA",
+   "nombre": "Estabilizador de tensión 600W con entradas USB",
+   "precio": 98000,
+   "descripcion": "Estabilizador de tensión - Protector de voltaje 1200VA/600W - 6 tomacorrientes y 2 entradas USB 2.4A",
+   "imagen": "img/fvr-1202usb-a.jpg?v=9357dbbf"
   },
   {
    "id": "FVP-1202B-A",
@@ -667,15 +667,6 @@ window.CATALOGO = {
    "imagen": "img/mw302r.jpg?v=02cfef98"
   },
   {
-   "id": "UNK-660",
-   "categoria": "Electrónica",
-   "marca": "NOVIK",
-   "nombre": "Sistema de dos micrófonos inalámbricos",
-   "precio": 375000,
-   "descripcion": "UNK-660 Sistema de dos micrófonos inalámbricos - Transmisión digital con 300 canales de frecuencia",
-   "imagen": "img/unk-660.jpg?v=117db009"
-  },
-  {
    "id": "UNK-330",
    "categoria": "Electrónica",
    "marca": "NOVIK",
@@ -683,6 +674,15 @@ window.CATALOGO = {
    "precio": 275000,
    "descripcion": "UNK-330 Sistema de dos micrófonos inalámbricos - Transmisión digital",
    "imagen": "img/unk-330.jpg?v=d2d6d468"
+  },
+  {
+   "id": "UNK-660",
+   "categoria": "Electrónica",
+   "marca": "NOVIK",
+   "nombre": "Sistema de dos micrófonos inalámbricos",
+   "precio": 375000,
+   "descripcion": "UNK-660 Sistema de dos micrófonos inalámbricos - Transmisión digital con 300 canales de frecuencia",
+   "imagen": "img/unk-660.jpg?v=117db009"
   },
   {
    "id": "USB-SD-TF",
@@ -1268,6 +1268,15 @@ window.CATALOGO = {
    "precio": 405000,
    "descripcion": "DMX - Rueda de colores y figuras - 7 Colores - 7 Globos - Efecto de flash con velocidad - Paneo: 540 Inclinación (tilt): 270 - Display digital multi función",
    "imagen": "img/movingled500-gbr.jpg?v=253352dc"
+  },
+  {
+   "id": "GD30CE12NAT",
+   "categoria": "INSTRUMENTOS",
+   "marca": "TAKAMINI",
+   "nombre": "GUITARRA ELECTROACÚSTICA TAKAMINE GD30 12 CUERDAS NATURAL",
+   "precio": 2285000,
+   "descripcion": "",
+   "imagen": "img/gd30ce12nat.jpg?v=b59fda0f"
   },
   {
    "id": "GD30CEBLK",
