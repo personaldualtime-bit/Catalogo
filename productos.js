@@ -1474,7 +1474,7 @@ window.CATALOGO = {
    "nombre": "TOCADISCOS",
    "precio": 298000,
    "descripcion": "Tocadiscos transmisión por correa - Tres velocidades de reproducción 33, 45 y 78 RPM - Bluetooth - Parlantes externos",
-   "imagen": "img/w410.jpg?v=a85f5411"
+   "imagen": "img/w410.jpg?v=eb3e919f"
   }
  ]
 };
