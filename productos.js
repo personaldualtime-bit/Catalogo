@@ -289,15 +289,6 @@ window.CATALOGO = {
    "imagen": "img/d-rk3.jpg?v=0add060c"
   },
   {
-   "id": "D-RK9",
-   "categoria": "Electrónica",
-   "marca": "DAIHATSU",
-   "nombre": "RADIO PORTÁTIL AM FM",
-   "precio": 39000,
-   "descripcion": "Radio portátil (funciona con pilas AA) AM FM sintonización analógica",
-   "imagen": "img/d-rk9.jpg?v=06158d88"
-  },
-  {
    "id": "D-RP400",
    "categoria": "Electrónica",
    "marca": "DAIHATSU",
@@ -305,6 +296,15 @@ window.CATALOGO = {
    "precio": 78000,
    "descripcion": "Radio AM FM - Funciona con 4 pilas \"C\" o a 220V",
    "imagen": "img/d-rp400.jpg?v=23643d2d"
+  },
+  {
+   "id": "D-RK9",
+   "categoria": "Electrónica",
+   "marca": "DAIHATSU",
+   "nombre": "RADIO PORTÁTIL AM FM",
+   "precio": 39000,
+   "descripcion": "Radio portátil (funciona con pilas AA) AM FM sintonización analógica",
+   "imagen": "img/d-rk9.jpg?v=06158d88"
   },
   {
    "id": "D-RP61USB",
@@ -667,15 +667,6 @@ window.CATALOGO = {
    "imagen": "img/mw302r.jpg?v=02cfef98"
   },
   {
-   "id": "UNK-330",
-   "categoria": "Electrónica",
-   "marca": "NOVIK",
-   "nombre": "Sistema de dos micrófonos inalámbricos",
-   "precio": 275000,
-   "descripcion": "UNK-330 Sistema de dos micrófonos inalámbricos - Transmisión digital",
-   "imagen": "img/unk-330.jpg?v=d2d6d468"
-  },
-  {
    "id": "UNK-660",
    "categoria": "Electrónica",
    "marca": "NOVIK",
@@ -683,6 +674,15 @@ window.CATALOGO = {
    "precio": 375000,
    "descripcion": "UNK-660 Sistema de dos micrófonos inalámbricos - Transmisión digital con 300 canales de frecuencia",
    "imagen": "img/unk-660.jpg?v=117db009"
+  },
+  {
+   "id": "UNK-330",
+   "categoria": "Electrónica",
+   "marca": "NOVIK",
+   "nombre": "Sistema de dos micrófonos inalámbricos",
+   "precio": 275000,
+   "descripcion": "UNK-330 Sistema de dos micrófonos inalámbricos - Transmisión digital",
+   "imagen": "img/unk-330.jpg?v=d2d6d468"
   },
   {
    "id": "USB-SD-TF",
