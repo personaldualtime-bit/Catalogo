@@ -280,15 +280,6 @@ window.CATALOGO = {
    "imagen": "img/d-rk7.jpg?v=a18b88bc"
   },
   {
-   "id": "D-RP400",
-   "categoria": "Electrónica",
-   "marca": "DAIHATSU",
-   "nombre": "RADIO AM FM",
-   "precio": 78000,
-   "descripcion": "Radio AM FM - Funciona con 4 pilas \"C\" o a 220V",
-   "imagen": "img/d-rp400.jpg?v=23643d2d"
-  },
-  {
    "id": "D-RK3",
    "categoria": "Electrónica",
    "marca": "DAIHATSU",
@@ -307,13 +298,13 @@ window.CATALOGO = {
    "imagen": "img/d-rk9.jpg?v=06158d88"
   },
   {
-   "id": "D-RP62USB",
+   "id": "D-RP400",
    "categoria": "Electrónica",
    "marca": "DAIHATSU",
-   "nombre": "RADIO RECARGABLE AM FM MP3",
-   "precio": 66000,
-   "descripcion": "Radio AM FM - Batería recargable - Bluetooth - USB MP3 - Linterna incorporada",
-   "imagen": "img/d-rp62usb.jpg?v=ccd41bc2"
+   "nombre": "RADIO AM FM",
+   "precio": 78000,
+   "descripcion": "Radio AM FM - Funciona con 4 pilas \"C\" o a 220V",
+   "imagen": "img/d-rp400.jpg?v=23643d2d"
   },
   {
    "id": "D-RP61USB",
@@ -323,6 +314,15 @@ window.CATALOGO = {
    "precio": 66000,
    "descripcion": "Radio AM FM - Batería recargable - Bluetooth - USB MP3 - Linterna incorporada",
    "imagen": "img/d-rp61usb.jpg?v=0490f1aa"
+  },
+  {
+   "id": "D-RP62USB",
+   "categoria": "Electrónica",
+   "marca": "DAIHATSU",
+   "nombre": "RADIO RECARGABLE AM FM MP3",
+   "precio": 66000,
+   "descripcion": "Radio AM FM - Batería recargable - Bluetooth - USB MP3 - Linterna incorporada",
+   "imagen": "img/d-rp62usb.jpg?v=ccd41bc2"
   },
   {
    "id": "D-RP60PRO",
@@ -1268,6 +1268,15 @@ window.CATALOGO = {
    "precio": 405000,
    "descripcion": "DMX - Rueda de colores y figuras - 7 Colores - 7 Globos - Efecto de flash con velocidad - Paneo: 540 Inclinación (tilt): 270 - Display digital multi función",
    "imagen": "img/movingled500-gbr.jpg?v=253352dc"
+  },
+  {
+   "id": "GD30CEBLK",
+   "categoria": "INSTRUMENTOS",
+   "marca": "TAKAMINE",
+   "nombre": "GUITARRA ELECTROACÚSTICA TAKAMINE GD30 NEGRA",
+   "precio": 2260000,
+   "descripcion": "",
+   "imagen": ""
   }
  ]
 };
