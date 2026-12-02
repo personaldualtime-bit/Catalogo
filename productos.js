@@ -280,6 +280,15 @@ window.CATALOGO = {
    "imagen": "img/d-rk7.jpg?v=a18b88bc"
   },
   {
+   "id": "D-RK3",
+   "categoria": "Electrónica",
+   "marca": "DAIHATSU",
+   "nombre": "RADIO PORTÁTIL AM FM",
+   "precio": 39000,
+   "descripcion": "Radio portátil (funciona con pilas AA) AM FM sintonización analógica",
+   "imagen": "img/d-rk3.jpg?v=0add060c"
+  },
+  {
    "id": "D-RP400",
    "categoria": "Electrónica",
    "marca": "DAIHATSU",
@@ -298,13 +307,13 @@ window.CATALOGO = {
    "imagen": "img/d-rk9.jpg?v=06158d88"
   },
   {
-   "id": "D-RK3",
+   "id": "D-RP62USB",
    "categoria": "Electrónica",
    "marca": "DAIHATSU",
-   "nombre": "RADIO PORTÁTIL AM FM",
-   "precio": 39000,
-   "descripcion": "Radio portátil (funciona con pilas AA) AM FM sintonización analógica",
-   "imagen": "img/d-rk3.jpg?v=0add060c"
+   "nombre": "RADIO RECARGABLE AM FM MP3",
+   "precio": 66000,
+   "descripcion": "Radio AM FM - Batería recargable - Bluetooth - USB MP3 - Linterna incorporada",
+   "imagen": "img/d-rp62usb.jpg?v=ccd41bc2"
   },
   {
    "id": "D-RP61USB",
@@ -314,15 +323,6 @@ window.CATALOGO = {
    "precio": 66000,
    "descripcion": "Radio AM FM - Batería recargable - Bluetooth - USB MP3 - Linterna incorporada",
    "imagen": "img/d-rp61usb.jpg?v=0490f1aa"
-  },
-  {
-   "id": "D-RP62USB",
-   "categoria": "Electrónica",
-   "marca": "DAIHATSU",
-   "nombre": "RADIO RECARGABLE AM FM MP3",
-   "precio": 66000,
-   "descripcion": "Radio AM FM - Batería recargable - Bluetooth - USB MP3 - Linterna incorporada",
-   "imagen": "img/d-rp62usb.jpg?v=ccd41bc2"
   },
   {
    "id": "D-RP60PRO",
@@ -667,15 +667,6 @@ window.CATALOGO = {
    "imagen": "img/mw302r.jpg?v=02cfef98"
   },
   {
-   "id": "UNK-330",
-   "categoria": "Electrónica",
-   "marca": "NOVIK",
-   "nombre": "Sistema de dos micrófonos inalámbricos",
-   "precio": 275000,
-   "descripcion": "UNK-330 Sistema de dos micrófonos inalámbricos - Transmisión digital",
-   "imagen": "img/unk-330.jpg?v=d2d6d468"
-  },
-  {
    "id": "UNK-660",
    "categoria": "Electrónica",
    "marca": "NOVIK",
@@ -683,6 +674,15 @@ window.CATALOGO = {
    "precio": 375000,
    "descripcion": "UNK-660 Sistema de dos micrófonos inalámbricos - Transmisión digital con 300 canales de frecuencia",
    "imagen": "img/unk-660.jpg?v=117db009"
+  },
+  {
+   "id": "UNK-330",
+   "categoria": "Electrónica",
+   "marca": "NOVIK",
+   "nombre": "Sistema de dos micrófonos inalámbricos",
+   "precio": 275000,
+   "descripcion": "UNK-330 Sistema de dos micrófonos inalámbricos - Transmisión digital",
+   "imagen": "img/unk-330.jpg?v=d2d6d468"
   },
   {
    "id": "USB-SD-TF",
@@ -887,7 +887,7 @@ window.CATALOGO = {
    "categoria": "Guitarras",
    "marca": "GRACIA",
    "nombre": "GRACIA \"345\"",
-   "precio": 763000,
+   "precio": 862000,
    "descripcion": "Guitarra electroacústica media caja con corte y EQ Fishman 5 bandas",
    "imagen": "img/18.jpg?v=5a6df26e"
   },
@@ -896,7 +896,7 @@ window.CATALOGO = {
    "categoria": "Guitarras",
    "marca": "GRACIA",
    "nombre": "GRACIA \"JUMBO\"",
-   "precio": 1218000,
+   "precio": 1376000,
    "descripcion": "Guitarra electroacústica con corte y EQ Fishman \"Blend 301\" de 3 bandas",
    "imagen": "img/19.jpg?v=f4c0cce1"
   },
@@ -905,7 +905,7 @@ window.CATALOGO = {
    "categoria": "Guitarras",
    "marca": "GRACIA",
    "nombre": "GRACIA \"340\" EQ",
-   "precio": 734000,
+   "precio": 829000,
    "descripcion": "Guitarra electroacústica con corte y EQ Prener",
    "imagen": "img/22.jpg?v=b94810ed"
   },
@@ -959,7 +959,7 @@ window.CATALOGO = {
    "categoria": "Guitarras",
    "marca": "GRACIA",
    "nombre": "GRACIA \"CALMA\"",
-   "precio": 236000,
+   "precio": 266000,
    "descripcion": "Guitarra clásica/criolla 4/4 ideal para estudiantes o principiantes",
    "imagen": "img/280.jpg?v=896b3f34"
   },
@@ -968,7 +968,7 @@ window.CATALOGO = {
    "categoria": "Guitarras",
    "marca": "GRACIA",
    "nombre": "GRACIA \"CAMPERO\" EQ",
-   "precio": 686000,
+   "precio": 775000,
    "descripcion": "Guitarra clásica/criolla caja 3/4 con EQ Fishman",
    "imagen": "img/602.jpg?v=7dce3033"
   },
@@ -977,7 +977,7 @@ window.CATALOGO = {
    "categoria": "Guitarras",
    "marca": "GRACIA",
    "nombre": "GRACIA \"CHILL CAOBA\"",
-   "precio": 667000,
+   "precio": 753000,
    "descripcion": "Guitarra clásica/criolla viajera caja 3/4 EQ Fishman",
    "imagen": "img/82.jpg?v=8685c900"
   },
@@ -986,7 +986,7 @@ window.CATALOGO = {
    "categoria": "Guitarras",
    "marca": "GRACIA",
    "nombre": "GRACIA \"M10\" EQ",
-   "precio": 623000,
+   "precio": 704000,
    "descripcion": "Guitarra clásica/criolla con corte y EQ Fishman",
    "imagen": "img/72.jpg?v=204334a9"
   },
@@ -995,7 +995,7 @@ window.CATALOGO = {
    "categoria": "Guitarras",
    "marca": "GRACIA",
    "nombre": "GRACIA \"GOLD\"",
-   "precio": 1063000,
+   "precio": 1201000,
    "descripcion": "Guitarra clásica/criolla de estudio con corte - Tapa ciega - Media caja - EQ Fishman",
    "imagen": "img/50.jpg?v=43500f6e"
   },
@@ -1004,7 +1004,7 @@ window.CATALOGO = {
    "categoria": "Guitarras",
    "marca": "GRACIA",
    "nombre": "GRACIA \"M9\" EQ",
-   "precio": 566000,
+   "precio": 640000,
    "descripcion": "Guitarra clásica/criolla EQ Prener",
    "imagen": "img/73.jpg?v=5e684c9d"
   },
@@ -1013,7 +1013,7 @@ window.CATALOGO = {
    "categoria": "Guitarras",
    "marca": "GRACIA",
    "nombre": "GRACIA \"M9\"",
-   "precio": 440000,
+   "precio": 497000,
    "descripcion": "Guitarra clásica/criolla semi concierto",
    "imagen": "img/75.jpg?v=d5ac27e5"
   },
@@ -1022,7 +1022,7 @@ window.CATALOGO = {
    "categoria": "Guitarras",
    "marca": "GRACIA",
    "nombre": "GRACIA \"340\" EQ",
-   "precio": 706000,
+   "precio": 797000,
    "descripcion": "Guitarra electroacústica con corte y EQ Fishman",
    "imagen": "img/70.jpg?v=7469b835"
   },
@@ -1031,7 +1031,7 @@ window.CATALOGO = {
    "categoria": "Guitarras",
    "marca": "GRACIA",
    "nombre": "GRACIA \"M10\"",
-   "precio": 624000,
+   "precio": 705000,
    "descripcion": "Guitarra clásica/criolla con corte y EQ Prener 5 bandas canon/plug",
    "imagen": "img/172.jpg?v=8e04bee2"
   },
@@ -1040,7 +1040,7 @@ window.CATALOGO = {
    "categoria": "Guitarras",
    "marca": "GRACIA",
    "nombre": "GRACIA \"M2\"",
-   "precio": 343000,
+   "precio": 388000,
    "descripcion": "Guitarra clásica/criolla de estudio",
    "imagen": "img/69.jpg?v=880e982f"
   },
@@ -1049,7 +1049,7 @@ window.CATALOGO = {
    "categoria": "Guitarras",
    "marca": "GRACIA",
    "nombre": "GRACIA \"M6\" EQ",
-   "precio": 461000,
+   "precio": 521000,
    "descripcion": "Guitarra clásica/criolla con corte y EQ Prener",
    "imagen": "img/76.jpg?v=db53420a"
   },
@@ -1058,7 +1058,7 @@ window.CATALOGO = {
    "categoria": "Guitarras",
    "marca": "GRACIA",
    "nombre": "GRACIA \"PAISANA\" EQ",
-   "precio": 716000,
+   "precio": 809000,
    "descripcion": "Guitarra clásica/criolla con EQ Fishman",
    "imagen": "img/670.jpg?v=36fe5fab"
   },
@@ -1067,7 +1067,7 @@ window.CATALOGO = {
    "categoria": "Guitarras",
    "marca": "GRACIA",
    "nombre": "GRACIA \"SUREÑA\" EQ",
-   "precio": 686000,
+   "precio": 775000,
    "descripcion": "Guitarra clásica/criolla con EQ Fishman",
    "imagen": "img/601.jpg?v=47cdfd9b"
   },
@@ -1076,7 +1076,7 @@ window.CATALOGO = {
    "categoria": "Guitarras",
    "marca": "GRACIA",
    "nombre": "UKELELE SOPRANO EQ",
-   "precio": 297000,
+   "precio": 335000,
    "descripcion": "Ukelele soprano con EQ",
    "imagen": "img/ukeqgracia.jpg?v=2cc0b93e"
   },
@@ -1112,7 +1112,7 @@ window.CATALOGO = {
    "categoria": "Guitarras",
    "marca": "GRACIA",
    "nombre": "GRACIA \"M7\"",
-   "precio": 440000,
+   "precio": 497000,
    "descripcion": "Guitarra clásica/criolla semi concierto",
    "imagen": "img/77.jpg?v=90756699"
   },
@@ -1121,7 +1121,7 @@ window.CATALOGO = {
    "categoria": "Guitarras",
    "marca": "GRACIA",
    "nombre": "GRACIA \"D\"",
-   "precio": 840000,
+   "precio": 949000,
    "descripcion": "Guitarra clásica/criolla nivel concierto - Madera maciza - Cuerdas Savarez",
    "imagen": "img/27.jpg?v=ab27e477"
   },
@@ -1130,7 +1130,7 @@ window.CATALOGO = {
    "categoria": "Guitarras",
    "marca": "GRACIA",
    "nombre": "GRACIA \"M6\" EQ",
-   "precio": 530000,
+   "precio": 599000,
    "descripcion": "Guitarra clásica/criolla con corte - EQ Fishman",
    "imagen": "img/62.jpg?v=4e67bc09"
   },
@@ -1139,7 +1139,7 @@ window.CATALOGO = {
    "categoria": "Guitarras",
    "marca": "GRACIA",
    "nombre": "GRACIA \"PAISANA\"",
-   "precio": 637000,
+   "precio": 719000,
    "descripcion": "Guitarra clásica/criolla",
    "imagen": "img/585.jpg?v=7cffd74f"
   },
@@ -1175,7 +1175,7 @@ window.CATALOGO = {
    "categoria": "Guitarras",
    "marca": "GRACIA",
    "nombre": "GRACIA \"F\"",
-   "precio": 1221000,
+   "precio": 1380000,
    "descripcion": "Guitarra clásica/criolla nivel concierto - Madera maciza - Cuerdas Savarez",
    "imagen": "img/39.jpg?v=dda6dbc0"
   },
@@ -1184,7 +1184,7 @@ window.CATALOGO = {
    "categoria": "Guitarras",
    "marca": "GRACIA",
    "nombre": "GRACIA \"M10\"",
-   "precio": 495000,
+   "precio": 559000,
    "descripcion": "Guitarra clásica/criolla semi concierto con corte",
    "imagen": "img/44.jpg?v=ef5e3250"
   },
@@ -1193,7 +1193,7 @@ window.CATALOGO = {
    "categoria": "Guitarras",
    "marca": "GRACIA",
    "nombre": "GRACIA \"M3\"",
-   "precio": 371000,
+   "precio": 419000,
    "descripcion": "Guitarra clásica/criolla de estudio",
    "imagen": "img/46.jpg?v=bc959da0"
   },
@@ -1202,7 +1202,7 @@ window.CATALOGO = {
    "categoria": "Guitarras",
    "marca": "GRACIA",
    "nombre": "GRACIA \"M5\"",
-   "precio": 284000,
+   "precio": 321000,
    "descripcion": "Guitarra clásica/criolla de estudio",
    "imagen": "img/47.jpg?v=5fef358b"
   },
@@ -1211,7 +1211,7 @@ window.CATALOGO = {
    "categoria": "Guitarras",
    "marca": "GRACIA",
    "nombre": "GRACIA \"M5 COLOR\"",
-   "precio": 284000,
+   "precio": 321000,
    "descripcion": "Guitarra clásica/criolla de estudio color azul o rosado",
    "imagen": "img/49.jpg?v=5c20a3d1"
   },
@@ -1220,7 +1220,7 @@ window.CATALOGO = {
    "categoria": "Guitarras",
    "marca": "GRACIA",
    "nombre": "GRACIA \"M6\"",
-   "precio": 405000,
+   "precio": 458000,
    "descripcion": "Guitarra clásica/criolla de estudio con corte",
    "imagen": "img/43.jpg?v=1cd28a83"
   },
@@ -1229,7 +1229,7 @@ window.CATALOGO = {
    "categoria": "Guitarras",
    "marca": "GRACIA",
    "nombre": "GRACIA \"NIÑO\"",
-   "precio": 261000,
+   "precio": 295000,
    "descripcion": "Guitarra clásica/criolla para tamaño infantil",
    "imagen": "img/48.jpg?v=0d44cdf7"
   },
