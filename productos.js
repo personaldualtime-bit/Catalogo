@@ -1272,7 +1272,7 @@ window.CATALOGO = {
   {
    "id": "GD30CE12NAT",
    "categoria": "INSTRUMENTOS",
-   "marca": "TAKAMINI",
+   "marca": "TAKAMINE",
    "nombre": "GUITARRA ELECTROACÚSTICA TAKAMINE GD30 12 CUERDAS NATURAL",
    "precio": 2285000,
    "descripcion": "",
