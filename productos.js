@@ -280,6 +280,15 @@ window.CATALOGO = {
    "imagen": "img/d-rk7.jpg?v=a18b88bc"
   },
   {
+   "id": "D-RK9",
+   "categoria": "Electrónica",
+   "marca": "DAIHATSU",
+   "nombre": "RADIO PORTÁTIL AM FM",
+   "precio": 39000,
+   "descripcion": "Radio portátil (funciona con pilas AA) AM FM sintonización analógica",
+   "imagen": "img/d-rk9.jpg?v=06158d88"
+  },
+  {
    "id": "D-RP400",
    "categoria": "Electrónica",
    "marca": "DAIHATSU",
@@ -298,13 +307,13 @@ window.CATALOGO = {
    "imagen": "img/d-rk3.jpg?v=0add060c"
   },
   {
-   "id": "D-RK9",
+   "id": "D-RP61USB",
    "categoria": "Electrónica",
    "marca": "DAIHATSU",
-   "nombre": "RADIO PORTÁTIL AM FM",
-   "precio": 39000,
-   "descripcion": "Radio portátil (funciona con pilas AA) AM FM sintonización analógica",
-   "imagen": "img/d-rk9.jpg?v=06158d88"
+   "nombre": "RADIO RECARGABLE AM FM MP3",
+   "precio": 66000,
+   "descripcion": "Radio AM FM - Batería recargable - Bluetooth - USB MP3 - Linterna incorporada",
+   "imagen": "img/d-rp61usb.jpg?v=0490f1aa"
   },
   {
    "id": "D-RP62USB",
@@ -314,15 +323,6 @@ window.CATALOGO = {
    "precio": 66000,
    "descripcion": "Radio AM FM - Batería recargable - Bluetooth - USB MP3 - Linterna incorporada",
    "imagen": "img/d-rp62usb.jpg?v=ccd41bc2"
-  },
-  {
-   "id": "D-RP61USB",
-   "categoria": "Electrónica",
-   "marca": "DAIHATSU",
-   "nombre": "RADIO RECARGABLE AM FM MP3",
-   "precio": 66000,
-   "descripcion": "Radio AM FM - Batería recargable - Bluetooth - USB MP3 - Linterna incorporada",
-   "imagen": "img/d-rp61usb.jpg?v=0490f1aa"
   },
   {
    "id": "D-RP60PRO",
@@ -352,15 +352,6 @@ window.CATALOGO = {
    "imagen": "img/fvr-902a.jpg?v=287c3fda"
   },
   {
-   "id": "FVR-1202USB-A",
-   "categoria": "Electrónica",
-   "marca": "FORZA",
-   "nombre": "Estabilizador de tensión 600W con entradas USB",
-   "precio": 98000,
-   "descripcion": "Estabilizador de tensión - Protector de voltaje 1200VA/600W - 6 tomacorrientes y 2 entradas USB 2.4A",
-   "imagen": "img/fvr-1202usb-a.jpg?v=9357dbbf"
-  },
-  {
    "id": "FVR-1202A",
    "categoria": "Electrónica",
    "marca": "FORZA",
@@ -368,6 +359,15 @@ window.CATALOGO = {
    "precio": 80000,
    "descripcion": "Estabilizador de tensión - Protector de voltaje 1200VA/600W 6 tomacorrientes",
    "imagen": "img/fvr-1202a.jpg?v=6e1c0f5d"
+  },
+  {
+   "id": "FVR-1202USB-A",
+   "categoria": "Electrónica",
+   "marca": "FORZA",
+   "nombre": "Estabilizador de tensión 600W con entradas USB",
+   "precio": 98000,
+   "descripcion": "Estabilizador de tensión - Protector de voltaje 1200VA/600W - 6 tomacorrientes y 2 entradas USB 2.4A",
+   "imagen": "img/fvr-1202usb-a.jpg?v=9357dbbf"
   },
   {
    "id": "FVP-1202B-A",
