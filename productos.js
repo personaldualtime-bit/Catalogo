@@ -280,6 +280,15 @@ window.CATALOGO = {
    "imagen": "img/d-rk7.jpg?v=a18b88bc"
   },
   {
+   "id": "D-RP400",
+   "categoria": "Electrónica",
+   "marca": "DAIHATSU",
+   "nombre": "RADIO AM FM",
+   "precio": 78000,
+   "descripcion": "Radio AM FM - Funciona con 4 pilas \"C\" o a 220V",
+   "imagen": "img/d-rp400.jpg?v=23643d2d"
+  },
+  {
    "id": "D-RK3",
    "categoria": "Electrónica",
    "marca": "DAIHATSU",
@@ -298,13 +307,13 @@ window.CATALOGO = {
    "imagen": "img/d-rk9.jpg?v=06158d88"
   },
   {
-   "id": "D-RP400",
+   "id": "D-RP62USB",
    "categoria": "Electrónica",
    "marca": "DAIHATSU",
-   "nombre": "RADIO AM FM",
-   "precio": 78000,
-   "descripcion": "Radio AM FM - Funciona con 4 pilas \"C\" o a 220V",
-   "imagen": "img/d-rp400.jpg?v=23643d2d"
+   "nombre": "RADIO RECARGABLE AM FM MP3",
+   "precio": 66000,
+   "descripcion": "Radio AM FM - Batería recargable - Bluetooth - USB MP3 - Linterna incorporada",
+   "imagen": "img/d-rp62usb.jpg?v=ccd41bc2"
   },
   {
    "id": "D-RP61USB",
@@ -314,15 +323,6 @@ window.CATALOGO = {
    "precio": 66000,
    "descripcion": "Radio AM FM - Batería recargable - Bluetooth - USB MP3 - Linterna incorporada",
    "imagen": "img/d-rp61usb.jpg?v=0490f1aa"
-  },
-  {
-   "id": "D-RP62USB",
-   "categoria": "Electrónica",
-   "marca": "DAIHATSU",
-   "nombre": "RADIO RECARGABLE AM FM MP3",
-   "precio": 66000,
-   "descripcion": "Radio AM FM - Batería recargable - Bluetooth - USB MP3 - Linterna incorporada",
-   "imagen": "img/d-rp62usb.jpg?v=ccd41bc2"
   },
   {
    "id": "D-RP60PRO",
@@ -352,15 +352,6 @@ window.CATALOGO = {
    "imagen": "img/fvr-902a.jpg?v=287c3fda"
   },
   {
-   "id": "FVR-1202A",
-   "categoria": "Electrónica",
-   "marca": "FORZA",
-   "nombre": "Estabilizador de tensión 600W",
-   "precio": 80000,
-   "descripcion": "Estabilizador de tensión - Protector de voltaje 1200VA/600W 6 tomacorrientes",
-   "imagen": "img/fvr-1202a.jpg?v=6e1c0f5d"
-  },
-  {
    "id": "FVR-1202USB-A",
    "categoria": "Electrónica",
    "marca": "FORZA",
@@ -368,6 +359,15 @@ window.CATALOGO = {
    "precio": 98000,
    "descripcion": "Estabilizador de tensión - Protector de voltaje 1200VA/600W - 6 tomacorrientes y 2 entradas USB 2.4A",
    "imagen": "img/fvr-1202usb-a.jpg?v=9357dbbf"
+  },
+  {
+   "id": "FVR-1202A",
+   "categoria": "Electrónica",
+   "marca": "FORZA",
+   "nombre": "Estabilizador de tensión 600W",
+   "precio": 80000,
+   "descripcion": "Estabilizador de tensión - Protector de voltaje 1200VA/600W 6 tomacorrientes",
+   "imagen": "img/fvr-1202a.jpg?v=6e1c0f5d"
   },
   {
    "id": "FVP-1202B-A",
@@ -644,7 +644,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "KINGSTON",
    "nombre": "Micro SD con adaptador 64GB 100MB/S",
-   "precio": 61000,
+   "precio": 72000,
    "descripcion": "Micro SD con adaptador 64GB 100MB/S C10 U1 V10 A1",
    "imagen": "img/sdcs3-64gb.jpg?v=4683d53d"
   },
@@ -667,15 +667,6 @@ window.CATALOGO = {
    "imagen": "img/mw302r.jpg?v=02cfef98"
   },
   {
-   "id": "UNK-330",
-   "categoria": "Electrónica",
-   "marca": "NOVIK",
-   "nombre": "Sistema de dos micrófonos inalámbricos",
-   "precio": 275000,
-   "descripcion": "UNK-330 Sistema de dos micrófonos inalámbricos - Transmisión digital",
-   "imagen": "img/unk-330.jpg?v=d2d6d468"
-  },
-  {
    "id": "UNK-660",
    "categoria": "Electrónica",
    "marca": "NOVIK",
@@ -683,6 +674,15 @@ window.CATALOGO = {
    "precio": 375000,
    "descripcion": "UNK-660 Sistema de dos micrófonos inalámbricos - Transmisión digital con 300 canales de frecuencia",
    "imagen": "img/unk-660.jpg?v=117db009"
+  },
+  {
+   "id": "UNK-330",
+   "categoria": "Electrónica",
+   "marca": "NOVIK",
+   "nombre": "Sistema de dos micrófonos inalámbricos",
+   "precio": 275000,
+   "descripcion": "UNK-330 Sistema de dos micrófonos inalámbricos - Transmisión digital",
+   "imagen": "img/unk-330.jpg?v=d2d6d468"
   },
   {
    "id": "USB-SD-TF",
