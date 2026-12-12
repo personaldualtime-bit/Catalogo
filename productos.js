@@ -671,7 +671,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "NOVIK",
    "nombre": "Sistema de dos micrófonos inalámbricos",
-   "precio": 375000,
+   "precio": 411000,
    "descripcion": "UNK-660 Sistema de dos micrófonos inalámbricos - Transmisión digital con 300 canales de frecuencia",
    "imagen": "img/unk-660.jpg?v=117db009"
   },
@@ -680,7 +680,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "NOVIK",
    "nombre": "Sistema de dos micrófonos inalámbricos",
-   "precio": 275000,
+   "precio": 304000,
    "descripcion": "UNK-330 Sistema de dos micrófonos inalámbricos - Transmisión digital",
    "imagen": "img/unk-330.jpg?v=d2d6d468"
   },
