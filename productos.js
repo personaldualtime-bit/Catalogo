@@ -833,7 +833,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "WINCO",
    "nombre": "TOCADISCOS",
-   "precio": 320000,
+   "precio": 350000,
    "descripcion": "Tocadiscos transmisión por correa - Tres velocidades de reproducción 33, 45 y 78 RPM - Bluetooth - Parlantes externos",
    "imagen": "img/w410.jpg?v=eb3e919f"
   },
@@ -851,7 +851,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "WINCO",
    "nombre": "TOCADISCOS",
-   "precio": 273000,
+   "precio": 300000,
    "descripcion": "Tocadiscos transmisión por correa - Tres velocidades de reproducción 33, 45 y 78 RPM - Bluetooth",
    "imagen": "img/w406c.jpg?v=1d5e4d5a"
   },
