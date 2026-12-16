@@ -73,15 +73,6 @@ window.CATALOGO = {
    "imagen": "img/jbl-flip6.jpg?v=122ae9d1"
   },
   {
-   "id": "JBL GO4",
-   "categoria": "AUDIO",
-   "marca": "JBL",
-   "nombre": "Parlante Bluetooth",
-   "precio": 135000,
-   "descripcion": "GO 4 Parlante Bluetooth v5.3 - 7hs de batería - IP67",
-   "imagen": "img/jbl-go4.jpg?v=16448bbb"
-  },
-  {
    "id": "JBL GO5",
    "categoria": "AUDIO",
    "marca": "JBL",
@@ -89,6 +80,15 @@ window.CATALOGO = {
    "precio": 150000,
    "descripcion": "GO 5 Parlante Bluetooth v6.0 - 10hs de batería - IP68",
    "imagen": "img/jbl-go5.jpg?v=a7aca462"
+  },
+  {
+   "id": "JBL GO4",
+   "categoria": "AUDIO",
+   "marca": "JBL",
+   "nombre": "Parlante Bluetooth",
+   "precio": 149000,
+   "descripcion": "GO 4 Parlante Bluetooth v5.3 - 7hs de batería - IP67",
+   "imagen": "img/jbl-go4.jpg?v=16448bbb"
   },
   {
    "id": "JBL GO ESSENTIAL",
