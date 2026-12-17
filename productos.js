@@ -50,7 +50,7 @@ window.CATALOGO = {
    "categoria": "AUDIO",
    "marca": "JBL",
    "nombre": "Auriculares inalámbricos BT",
-   "precio": 195000,
+   "precio": 207000,
    "descripcion": "WAVE BEAM 2 Auriculares inalámbricos BT - 40 hs de batería - Cancelación de ruido incorporada - Perfect fit",
    "imagen": "img/jbl-wave-beam-2.jpg?v=b2b654dc"
   },
@@ -280,15 +280,6 @@ window.CATALOGO = {
    "imagen": "img/d-rk7.jpg?v=a18b88bc"
   },
   {
-   "id": "D-RK9",
-   "categoria": "Electrónica",
-   "marca": "DAIHATSU",
-   "nombre": "RADIO PORTÁTIL AM FM",
-   "precio": 39000,
-   "descripcion": "Radio portátil (funciona con pilas AA) AM FM sintonización analógica",
-   "imagen": "img/d-rk9.jpg?v=06158d88"
-  },
-  {
    "id": "D-RK3",
    "categoria": "Electrónica",
    "marca": "DAIHATSU",
@@ -307,13 +298,13 @@ window.CATALOGO = {
    "imagen": "img/d-rp400.jpg?v=23643d2d"
   },
   {
-   "id": "D-RP62USB",
+   "id": "D-RK9",
    "categoria": "Electrónica",
    "marca": "DAIHATSU",
-   "nombre": "RADIO RECARGABLE AM FM MP3",
-   "precio": 66000,
-   "descripcion": "Radio AM FM - Batería recargable - Bluetooth - USB MP3 - Linterna incorporada",
-   "imagen": "img/d-rp62usb.jpg?v=ccd41bc2"
+   "nombre": "RADIO PORTÁTIL AM FM",
+   "precio": 39000,
+   "descripcion": "Radio portátil (funciona con pilas AA) AM FM sintonización analógica",
+   "imagen": "img/d-rk9.jpg?v=06158d88"
   },
   {
    "id": "D-RP61USB",
@@ -323,6 +314,15 @@ window.CATALOGO = {
    "precio": 66000,
    "descripcion": "Radio AM FM - Batería recargable - Bluetooth - USB MP3 - Linterna incorporada",
    "imagen": "img/d-rp61usb.jpg?v=0490f1aa"
+  },
+  {
+   "id": "D-RP62USB",
+   "categoria": "Electrónica",
+   "marca": "DAIHATSU",
+   "nombre": "RADIO RECARGABLE AM FM MP3",
+   "precio": 66000,
+   "descripcion": "Radio AM FM - Batería recargable - Bluetooth - USB MP3 - Linterna incorporada",
+   "imagen": "img/d-rp62usb.jpg?v=ccd41bc2"
   },
   {
    "id": "D-RP60PRO",
@@ -352,15 +352,6 @@ window.CATALOGO = {
    "imagen": "img/fvr-902a.jpg?v=287c3fda"
   },
   {
-   "id": "FVR-1202USB-A",
-   "categoria": "Electrónica",
-   "marca": "FORZA",
-   "nombre": "Estabilizador de tensión 600W con entradas USB",
-   "precio": 98000,
-   "descripcion": "Estabilizador de tensión - Protector de voltaje 1200VA/600W - 6 tomacorrientes y 2 entradas USB 2.4A",
-   "imagen": "img/fvr-1202usb-a.jpg?v=9357dbbf"
-  },
-  {
    "id": "FVR-1202A",
    "categoria": "Electrónica",
    "marca": "FORZA",
@@ -368,6 +359,15 @@ window.CATALOGO = {
    "precio": 80000,
    "descripcion": "Estabilizador de tensión - Protector de voltaje 1200VA/600W 6 tomacorrientes",
    "imagen": "img/fvr-1202a.jpg?v=6e1c0f5d"
+  },
+  {
+   "id": "FVR-1202USB-A",
+   "categoria": "Electrónica",
+   "marca": "FORZA",
+   "nombre": "Estabilizador de tensión 600W con entradas USB",
+   "precio": 98000,
+   "descripcion": "Estabilizador de tensión - Protector de voltaje 1200VA/600W - 6 tomacorrientes y 2 entradas USB 2.4A",
+   "imagen": "img/fvr-1202usb-a.jpg?v=9357dbbf"
   },
   {
    "id": "FVP-1202B-A",
@@ -392,7 +392,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "HIKSEMI",
    "nombre": "Pendrive 128GB USB A 3.0",
-   "precio": 73000,
+   "precio": 78000,
    "descripcion": "Pendrive 128GB USB A 3.0",
    "imagen": "img/hs-usb-m200-std-128g.jpg?v=b22f1f35"
   },
@@ -401,7 +401,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "HIKSEMI",
    "nombre": "Pendrive 64GB USB A 3.0",
-   "precio": 49000,
+   "precio": 51000,
    "descripcion": "Pendrive Rotary 64GB USB A 3.0",
    "imagen": "img/hs-usb-m200s-64g-u3.jpg?v=4625ad59"
   },
@@ -410,7 +410,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "HIKSEMI",
    "nombre": "Micro SD 256GB 92MB/S",
-   "precio": 282000,
+   "precio": 298000,
    "descripcion": "Micro SD 256GB 92MB/S V30",
    "imagen": "img/hs-tf-e1-256g.jpg?v=5d69da7a"
   },
@@ -419,7 +419,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "HIKSEMI",
    "nombre": "Micro SD 512GB 92MB/S",
-   "precio": 348000,
+   "precio": 368000,
    "descripcion": "Micro SD 512GB 92MB/S V30",
    "imagen": "img/hs-tf-e1-512g.jpg?v=00c6ce26"
   },
@@ -428,7 +428,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "HIKSEMI",
    "nombre": "Pendrive Dual 128GB USB A 3.2 - C",
-   "precio": 79000,
+   "precio": 83000,
    "descripcion": "Pendrive Dual 128GB USB A 3.2 - c",
    "imagen": "img/hs-usb-e307c-std-128.jpg?v=3146acf7"
   },
@@ -527,7 +527,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "KELYX",
    "nombre": "Webcam Full HD 1080p",
-   "precio": 30000,
+   "precio": 32000,
    "descripcion": "Webcam Full HD 1080p con micrófono",
    "imagen": "img/kl-webcam-1080p.jpg?v=017c7abe"
   },
@@ -536,7 +536,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "KINGSTON",
    "nombre": "Micro SD con adaptador 512GB 100MB/S",
-   "precio": 385000,
+   "precio": 408000,
    "descripcion": "Micro SD con adaptador 512GB 100MB/S C10 U3 A1",
    "imagen": "img/sdc2-512gb.jpg?v=fd7959cd"
   },
@@ -545,7 +545,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "KINGSTON",
    "nombre": "Micro SD con adaptador 256GB 100MB/S",
-   "precio": 143000,
+   "precio": 151000,
    "descripcion": "Micro SD con adaptador 256GB 100MB/S C10 U3 A1",
    "imagen": "img/sdcs2-256gb.jpg?v=0bf63d8e"
   },
@@ -554,7 +554,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "KINGSTON",
    "nombre": "Disco Estado Sólido 500GB",
-   "precio": 379000,
+   "precio": 401000,
    "descripcion": "Disco Estado Sólido 500GB  PCIe 4.0 NVMe M.2",
    "imagen": "img/snv3s-500g.jpg?v=3072832a"
   },
@@ -572,7 +572,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "LOGITECH",
    "nombre": "Mouse con cable USB",
-   "precio": 17000,
+   "precio": 18000,
    "descripcion": "Mouse con cable USB",
    "imagen": "img/m100.jpg?v=d4b54ef2"
   },
@@ -581,7 +581,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "LOGITECH",
    "nombre": "Webcam Full HD1080p",
-   "precio": 247000,
+   "precio": 261000,
    "descripcion": "Webcam Full HD 1080p con tapa de obturador",
    "imagen": "img/c920s.jpg?v=3114a217"
   },
@@ -590,7 +590,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "LOGITECH",
    "nombre": "Webcam HD",
-   "precio": 68000,
+   "precio": 72000,
    "descripcion": "Webcam HD 720p",
    "imagen": "img/c270.jpg?v=ac1fe892"
   },
@@ -599,7 +599,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "MERCUSYS",
    "nombre": "Repetidor extensor de WiFi",
-   "precio": 37000,
+   "precio": 39000,
    "descripcion": "Repetidor extensor de WiFi 300 Mbps 2.4GHz",
    "imagen": "img/mw300re.jpg?v=df1f25ed"
   },
@@ -608,7 +608,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "MERCUSYS",
    "nombre": "Receptor WiFi de dos antenas 300Mbps",
-   "precio": 25000,
+   "precio": 27000,
    "descripcion": "Receptor WiFi de dos antenas 300 Mbps 5dBi",
    "imagen": "img/mw300uh.jpg?v=49f55f96"
   },
@@ -617,7 +617,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "MERCUSYS",
    "nombre": "Router doble banda multifunción AC750",
-   "precio": 49000,
+   "precio": 52000,
    "descripcion": "Router doble banda 2.4GHz 433Mbps/5GHz 300Mbps - Extensor de rango - Punto de acceso",
    "imagen": "img/mr20.jpg?v=bbc6fff8"
   },
@@ -626,7 +626,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "MERCUSYS",
    "nombre": "Switch internet 5 puertos",
-   "precio": 26000,
+   "precio": 27000,
    "descripcion": "Switch internet 5 puertos 1000 Mbps",
    "imagen": "img/ms105g.jpg?v=ce44fb98"
   },
@@ -635,7 +635,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "KINGSTON",
    "nombre": "Micro SD con adaptador 128GB 150MB/S",
-   "precio": 107000,
+   "precio": 113000,
    "descripcion": "Micro SD con adaptador 128GB 150MB/S C10 U1 V10 A1",
    "imagen": "img/sdcs3-128gb.jpg?v=ca1a21ef"
   },
@@ -644,7 +644,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "KINGSTON",
    "nombre": "Micro SD con adaptador 64GB 100MB/S",
-   "precio": 72000,
+   "precio": 77000,
    "descripcion": "Micro SD con adaptador 64GB 100MB/S C10 U1 V10 A1",
    "imagen": "img/sdcs3-64gb.jpg?v=4683d53d"
   },
@@ -653,7 +653,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "LOGITECH",
    "nombre": "Mouse inalámbrico BT",
-   "precio": 44000,
+   "precio": 47000,
    "descripcion": "Mouse inalámbrico BT Silent Touch",
    "imagen": "img/m240-silent.jpg?v=4bf38285"
   },
@@ -662,7 +662,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "MERCUSYS",
    "nombre": "Router Inalámbrico 300Mbps - 4 Modos",
-   "precio": 31000,
+   "precio": 33000,
    "descripcion": "Router Inalámbrico 300Mbps - Multimodo: WISIP, router, extensor de rango y punto de acceso",
    "imagen": "img/mw302r.jpg?v=02cfef98"
   },
@@ -716,7 +716,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "RAPTOR",
    "nombre": "Mouse con cable USB - 9 Botones - 8000DPI",
-   "precio": 28000,
+   "precio": 30000,
    "descripcion": "Mouse con cable USB - 9 Botones - 8000DPI - Sensor de juego estable",
    "imagen": "img/rap-mou-led-9bot.jpg?v=eebcb7ec"
   },
@@ -725,7 +725,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "RAPTOR",
    "nombre": "Mouse inalámbrico 12800 DPI",
-   "precio": 45000,
+   "precio": 47000,
    "descripcion": "Mouse inalámbrico ultra liviano 12800DPI - Bluetooth + 2.4G Dongle + Cable",
    "imagen": "img/rap-mou-wireless-led.jpg?v=fa4521f0"
   },
@@ -734,7 +734,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "TP-LINK",
    "nombre": "Repetidor extensor de WiFi",
-   "precio": 73000,
+   "precio": 77000,
    "descripcion": "Repetidor extensor de WiFi doble banda - 300 Mbps 2.4GHz - 433 Mbps 5GHz",
    "imagen": "img/re200.jpg?v=3a1ead02"
   },
@@ -761,7 +761,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "TP-LINK",
    "nombre": "Receptor inalámbrico de WiFi doble banda y BT",
-   "precio": 37000,
+   "precio": 39000,
    "descripcion": "Receptor inalámbrico de WiFi doble banda 2.4GHZ 200Mbps - 5GHZ 433 Mbps y Bluetooth 4.2",
    "imagen": "img/archer-t2ub-nano.jpg?v=f4d441af"
   },
@@ -770,7 +770,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "TP-LINK",
    "nombre": "Receptor inalámbrico WiFi 2.4GHZ 150Mbps",
-   "precio": 21000,
+   "precio": 22000,
    "descripcion": "Receptor inalámbrico WiFi 2.GHZ 150Mbps",
    "imagen": "img/tl-wn725n.jpg?v=ded430ee"
   },
@@ -779,7 +779,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "TP-LINK",
    "nombre": "Router doble banda 867Mbps 5GHz - 400Mbps 2.4GHz",
-   "precio": 92000,
+   "precio": 97000,
    "descripcion": "Router doble banda 4 antenas AC1200 867Mbps 5GHz - 400Mbps 2.4GHz",
    "imagen": "img/archer-c64.jpg?v=00223d71"
   },
@@ -788,7 +788,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "TP-LINK",
    "nombre": "Router Inalámbrico 300Mbps - Punto de acceso",
-   "precio": 49000,
+   "precio": 52000,
    "descripcion": "Router Inalámbrico 300Mbps - Punto de acceso - IPTV",
    "imagen": "img/tl-wr850n.jpg?v=2daef958"
   },
@@ -797,7 +797,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "TP-LINK",
    "nombre": "Receptor inalámbrico WiFi doble banda 5GHZ - 2.4GHZ",
-   "precio": 50000,
+   "precio": 53000,
    "descripcion": "Receptor inalámbrico WiFi 2.GHZ 400Mbps - 5GHZ 867Mpbs",
    "imagen": "img/archer-t3u-nano.jpg?v=46710c99"
   },
@@ -806,7 +806,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "GENIUS",
    "nombre": "Webcam Full HD 1080p",
-   "precio": 90000,
+   "precio": 95000,
    "descripcion": "Webcam FaceCam Light Full HD 1080p - USB A y C",
    "imagen": "img/facecam-genius.jpg?v=d8ee191a"
   },
@@ -824,7 +824,7 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "WESTERN DIGITAL",
    "nombre": "Disco Estado Sólido 500GB 2.5\"",
-   "precio": 303000,
+   "precio": 321000,
    "descripcion": "Disco Estado Sólido 500GB 2.5\" SATA SSD",
    "imagen": "img/wds500g5g0a.jpg?v=a14d3352"
   },
