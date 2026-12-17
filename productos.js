@@ -112,9 +112,9 @@ window.CATALOGO = {
    "id": "FM-12-2A",
    "categoria": "Electrónica",
    "marca": "VAPEX",
-   "nombre": "Entrada: 175-265V 50/60Hz 0,28A / Salida: 12V 2000 mAh 25W",
+   "nombre": "FUENTE SWITCHING 12V 2A",
    "precio": 17000,
-   "descripcion": "",
+   "descripcion": "Entrada: 175-265V 50/60Hz 0,28A / Salida: 12V 2000 mAh 25W",
    "imagen": "img/fm-12-2a.jpg?v=cbc1cfa7"
   },
   {
@@ -148,9 +148,9 @@ window.CATALOGO = {
    "id": "FM-12-10A",
    "categoria": "Electrónica",
    "marca": "VAPEX",
-   "nombre": "Entrada: 175-265V 50/60Hz 1,39A / Salida: 12V 10000 mAh 120W",
+   "nombre": "FUENTE SWITCHING 12V 10A",
    "precio": 44000,
-   "descripcion": "",
+   "descripcion": "Entrada: 175-265V 50/60Hz 1,39A / Salida: 12V 10000 mAh 120W",
    "imagen": "img/fm-12-10a.jpg?v=cbc1cfa7"
   },
   {
@@ -166,9 +166,9 @@ window.CATALOGO = {
    "id": "FM-12-20A",
    "categoria": "Electrónica",
    "marca": "VAPEX",
-   "nombre": "Entrada: 175-265V 50/60Hz 2,78A / Salida: 12V 20000 mAh 250W",
+   "nombre": "FUENTE SWITCHING 12V20A",
    "precio": 69000,
-   "descripcion": "",
+   "descripcion": "Entrada: 175-265V 50/60Hz 2,78A / Salida: 12V 20000 mAh 250W",
    "imagen": "img/fm-12-20a.jpg?v=cbc1cfa7"
   },
   {
