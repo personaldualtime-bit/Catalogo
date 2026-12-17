@@ -280,15 +280,6 @@ window.CATALOGO = {
    "imagen": "img/d-rk7.jpg?v=a18b88bc"
   },
   {
-   "id": "D-RP400",
-   "categoria": "Electrónica",
-   "marca": "DAIHATSU",
-   "nombre": "RADIO AM FM",
-   "precio": 78000,
-   "descripcion": "Radio AM FM - Funciona con 4 pilas \"C\" o a 220V",
-   "imagen": "img/d-rp400.jpg?v=23643d2d"
-  },
-  {
    "id": "D-RK9",
    "categoria": "Electrónica",
    "marca": "DAIHATSU",
@@ -305,6 +296,15 @@ window.CATALOGO = {
    "precio": 39000,
    "descripcion": "Radio portátil (funciona con pilas AA) AM FM sintonización analógica",
    "imagen": "img/d-rk3.jpg?v=0add060c"
+  },
+  {
+   "id": "D-RP400",
+   "categoria": "Electrónica",
+   "marca": "DAIHATSU",
+   "nombre": "RADIO AM FM",
+   "precio": 78000,
+   "descripcion": "Radio AM FM - Funciona con 4 pilas \"C\" o a 220V",
+   "imagen": "img/d-rp400.jpg?v=23643d2d"
   },
   {
    "id": "D-RP62USB",
@@ -667,15 +667,6 @@ window.CATALOGO = {
    "imagen": "img/mw302r.jpg?v=02cfef98"
   },
   {
-   "id": "UNK-660",
-   "categoria": "Electrónica",
-   "marca": "NOVIK",
-   "nombre": "Sistema de dos micrófonos inalámbricos",
-   "precio": 411000,
-   "descripcion": "UNK-660 Sistema de dos micrófonos inalámbricos - Transmisión digital con 300 canales de frecuencia",
-   "imagen": "img/unk-660.jpg?v=117db009"
-  },
-  {
    "id": "UNK-330",
    "categoria": "Electrónica",
    "marca": "NOVIK",
@@ -683,6 +674,15 @@ window.CATALOGO = {
    "precio": 304000,
    "descripcion": "UNK-330 Sistema de dos micrófonos inalámbricos - Transmisión digital",
    "imagen": "img/unk-330.jpg?v=d2d6d468"
+  },
+  {
+   "id": "UNK-660",
+   "categoria": "Electrónica",
+   "marca": "NOVIK",
+   "nombre": "Sistema de dos micrófonos inalámbricos",
+   "precio": 411000,
+   "descripcion": "UNK-660 Sistema de dos micrófonos inalámbricos - Transmisión digital con 300 canales de frecuencia",
+   "imagen": "img/unk-660.jpg?v=117db009"
   },
   {
    "id": "USB-SD-TF",
@@ -730,6 +730,15 @@ window.CATALOGO = {
    "imagen": "img/rap-mou-wireless-led.jpg?v=fa4521f0"
   },
   {
+   "id": "RE200",
+   "categoria": "Electrónica",
+   "marca": "TP-LINK",
+   "nombre": "Repetidor extensor de WiFi",
+   "precio": 73000,
+   "descripcion": "Repetidor extensor de WiFi doble banda - 300 Mbps 2.4GHz - 433 Mbps 5GHz",
+   "imagen": "img/re200.jpg?v=3a1ead02"
+  },
+  {
    "id": "SDSQUNR-032G-GN3MA",
    "categoria": "Electrónica",
    "marca": "SAN DISK",
@@ -752,25 +761,16 @@ window.CATALOGO = {
    "categoria": "Electrónica",
    "marca": "TP-LINK",
    "nombre": "Receptor inalámbrico de WiFi doble banda y BT",
-   "precio": 36000,
+   "precio": 37000,
    "descripcion": "Receptor inalámbrico de WiFi doble banda 2.4GHZ 200Mbps - 5GHZ 433 Mbps y Bluetooth 4.2",
    "imagen": "img/archer-t2ub-nano.jpg?v=f4d441af"
-  },
-  {
-   "id": "RE200",
-   "categoria": "Electrónica",
-   "marca": "TP-LINK",
-   "nombre": "Repetidor extensor de WiFi",
-   "precio": 65000,
-   "descripcion": "Repetidor extensor de WiFi doble banda - 300 Mbps 2.4GHz - 433 Mbps 5GHz",
-   "imagen": "img/re200.jpg?v=3a1ead02"
   },
   {
    "id": "TL-WN725N",
    "categoria": "Electrónica",
    "marca": "TP-LINK",
    "nombre": "Receptor inalámbrico WiFi 2.4GHZ 150Mbps",
-   "precio": 22000,
+   "precio": 21000,
    "descripcion": "Receptor inalámbrico WiFi 2.GHZ 150Mbps",
    "imagen": "img/tl-wn725n.jpg?v=ded430ee"
   },
