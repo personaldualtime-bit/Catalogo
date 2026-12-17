@@ -100,6 +100,78 @@ window.CATALOGO = {
    "imagen": "img/jbl-go-essential.jpg?v=250d2e41"
   },
   {
+   "id": "FM-12-2A",
+   "categoria": "Electrónica",
+   "marca": "VAPEX",
+   "nombre": "Entrada: 175-265V 50/60Hz 0,28A / Salida: 12V 2000 mAh 25W",
+   "precio": 17000,
+   "descripcion": "",
+   "imagen": "img/fm-12-2a.jpg?v=cbc1cfa7"
+  },
+  {
+   "id": "FM-12-3A",
+   "categoria": "Electrónica",
+   "marca": "VAPEX",
+   "nombre": "Entrada: 175-265V 50/60Hz 0,42A / Salida: 12V 3000 mAh 40W",
+   "precio": 21000,
+   "descripcion": "",
+   "imagen": "img/fm-12-3a.jpg?v=cbc1cfa7"
+  },
+  {
+   "id": "FM-12-5A",
+   "categoria": "Electrónica",
+   "marca": "VAPEX",
+   "nombre": "Entrada: 175-265V 50/60Hz 0,69A / Salida: 12V 5000 mAh 60W",
+   "precio": 29000,
+   "descripcion": "",
+   "imagen": "img/fm-12-5a.jpg?v=cbc1cfa7"
+  },
+  {
+   "id": "FM-12-6,3A",
+   "categoria": "Electrónica",
+   "marca": "VAPEX",
+   "nombre": "Entrada: 175-265V 50/60Hz 0,87A / Salida: 12V 6300 mAh 80W",
+   "precio": 35000,
+   "descripcion": "",
+   "imagen": "img/fm-12-6-3a.jpg?v=cbc1cfa7"
+  },
+  {
+   "id": "FM-12-10A",
+   "categoria": "Electrónica",
+   "marca": "VAPEX",
+   "nombre": "Entrada: 175-265V 50/60Hz 1,39A / Salida: 12V 10000 mAh 120W",
+   "precio": 44000,
+   "descripcion": "",
+   "imagen": "img/fm-12-10a.jpg?v=cbc1cfa7"
+  },
+  {
+   "id": "FM-12-16A",
+   "categoria": "Electrónica",
+   "marca": "VAPEX",
+   "nombre": "Entrada: 175-265V 50/60Hz 2,22A / Salida: 12V 16000 mAh 200W",
+   "precio": 64000,
+   "descripcion": "",
+   "imagen": "img/fm-12-16a.jpg?v=cbc1cfa7"
+  },
+  {
+   "id": "FM-12-20A",
+   "categoria": "Electrónica",
+   "marca": "VAPEX",
+   "nombre": "Entrada: 175-265V 50/60Hz 2,78A / Salida: 12V 20000 mAh 250W",
+   "precio": 69000,
+   "descripcion": "",
+   "imagen": "img/fm-12-20a.jpg?v=cbc1cfa7"
+  },
+  {
+   "id": "FM-12-30A",
+   "categoria": "Electrónica",
+   "marca": "VAPEX",
+   "nombre": "Entrada: 175-265V 50/60Hz 4,17A / Salida: 12V 30000 mAh 350W",
+   "precio": 81000,
+   "descripcion": "",
+   "imagen": "img/fm-12-30a.jpg?v=cbc1cfa7"
+  },
+  {
    "id": "MSD-USB 2.0",
    "categoria": "Electrónica",
    "marca": "",
@@ -280,6 +352,15 @@ window.CATALOGO = {
    "imagen": "img/d-rk7.jpg?v=a18b88bc"
   },
   {
+   "id": "D-RK9",
+   "categoria": "Electrónica",
+   "marca": "DAIHATSU",
+   "nombre": "RADIO PORTÁTIL AM FM",
+   "precio": 39000,
+   "descripcion": "Radio portátil (funciona con pilas AA) AM FM sintonización analógica",
+   "imagen": "img/d-rk9.jpg?v=06158d88"
+  },
+  {
    "id": "D-RK3",
    "categoria": "Electrónica",
    "marca": "DAIHATSU",
@@ -298,13 +379,13 @@ window.CATALOGO = {
    "imagen": "img/d-rp400.jpg?v=23643d2d"
   },
   {
-   "id": "D-RK9",
+   "id": "D-RP61USB",
    "categoria": "Electrónica",
    "marca": "DAIHATSU",
-   "nombre": "RADIO PORTÁTIL AM FM",
-   "precio": 39000,
-   "descripcion": "Radio portátil (funciona con pilas AA) AM FM sintonización analógica",
-   "imagen": "img/d-rk9.jpg?v=06158d88"
+   "nombre": "RADIO RECARGABLE AM FM MP3",
+   "precio": 66000,
+   "descripcion": "Radio AM FM - Batería recargable - Bluetooth - USB MP3 - Linterna incorporada",
+   "imagen": "img/d-rp61usb.jpg?v=0490f1aa"
   },
   {
    "id": "D-RP62USB",
@@ -314,15 +395,6 @@ window.CATALOGO = {
    "precio": 66000,
    "descripcion": "Radio AM FM - Batería recargable - Bluetooth - USB MP3 - Linterna incorporada",
    "imagen": "img/d-rp62usb.jpg?v=ccd41bc2"
-  },
-  {
-   "id": "D-RP61USB",
-   "categoria": "Electrónica",
-   "marca": "DAIHATSU",
-   "nombre": "RADIO RECARGABLE AM FM MP3",
-   "precio": 66000,
-   "descripcion": "Radio AM FM - Batería recargable - Bluetooth - USB MP3 - Linterna incorporada",
-   "imagen": "img/d-rp61usb.jpg?v=0490f1aa"
   },
   {
    "id": "D-RP60PRO",
