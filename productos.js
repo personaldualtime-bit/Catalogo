@@ -82,6 +82,15 @@ window.CATALOGO = {
    "imagen": "img/jbl-go5.jpg?v=a7aca462"
   },
   {
+   "id": "D-C120USB",
+   "categoria": "AUDIO",
+   "marca": "DAIHATSU",
+   "nombre": "RADIO REPRODUCTOR",
+   "precio": 195000,
+   "descripcion": "Radio AM FM Reproductor CD USB MP3",
+   "imagen": "img/d-c120usb.jpg?v=6c622cec"
+  },
+  {
    "id": "JBL GO4",
    "categoria": "AUDIO",
    "marca": "JBL",
@@ -334,15 +343,6 @@ window.CATALOGO = {
    "imagen": "img/um2110.jpg?v=24aa0ddf"
   },
   {
-   "id": "D-C120USB",
-   "categoria": "Electrónica",
-   "marca": "DAIHATSU",
-   "nombre": "RADIO REPRODUCTOR",
-   "precio": 185000,
-   "descripcion": "Radio AM FM Reproductor CD USB MP3",
-   "imagen": "img/d-c120usb.jpg?v=6c622cec"
-  },
-  {
    "id": "D-RK7",
    "categoria": "Electrónica",
    "marca": "DAIHATSU",
@@ -352,13 +352,13 @@ window.CATALOGO = {
    "imagen": "img/d-rk7.jpg?v=a18b88bc"
   },
   {
-   "id": "D-RK9",
+   "id": "D-RP400",
    "categoria": "Electrónica",
    "marca": "DAIHATSU",
-   "nombre": "RADIO PORTÁTIL AM FM",
-   "precio": 39000,
-   "descripcion": "Radio portátil (funciona con pilas AA) AM FM sintonización analógica",
-   "imagen": "img/d-rk9.jpg?v=06158d88"
+   "nombre": "RADIO AM FM",
+   "precio": 78000,
+   "descripcion": "Radio AM FM - Funciona con 4 pilas \"C\" o a 220V",
+   "imagen": "img/d-rp400.jpg?v=23643d2d"
   },
   {
    "id": "D-RK3",
@@ -370,13 +370,13 @@ window.CATALOGO = {
    "imagen": "img/d-rk3.jpg?v=0add060c"
   },
   {
-   "id": "D-RP400",
+   "id": "D-RK9",
    "categoria": "Electrónica",
    "marca": "DAIHATSU",
-   "nombre": "RADIO AM FM",
-   "precio": 78000,
-   "descripcion": "Radio AM FM - Funciona con 4 pilas \"C\" o a 220V",
-   "imagen": "img/d-rp400.jpg?v=23643d2d"
+   "nombre": "RADIO PORTÁTIL AM FM",
+   "precio": 39000,
+   "descripcion": "Radio portátil (funciona con pilas AA) AM FM sintonización analógica",
+   "imagen": "img/d-rk9.jpg?v=06158d88"
   },
   {
    "id": "D-RP61USB",
