@@ -352,6 +352,15 @@ window.CATALOGO = {
    "imagen": "img/d-rk7.jpg?v=a18b88bc"
   },
   {
+   "id": "D-RK3",
+   "categoria": "Electrónica",
+   "marca": "DAIHATSU",
+   "nombre": "RADIO PORTÁTIL AM FM",
+   "precio": 39000,
+   "descripcion": "Radio portátil (funciona con pilas AA) AM FM sintonización analógica",
+   "imagen": "img/d-rk3.jpg?v=0add060c"
+  },
+  {
    "id": "D-RP400",
    "categoria": "Electrónica",
    "marca": "DAIHATSU",
@@ -368,15 +377,6 @@ window.CATALOGO = {
    "precio": 39000,
    "descripcion": "Radio portátil (funciona con pilas AA) AM FM sintonización analógica",
    "imagen": "img/d-rk9.jpg?v=06158d88"
-  },
-  {
-   "id": "D-RK3",
-   "categoria": "Electrónica",
-   "marca": "DAIHATSU",
-   "nombre": "RADIO PORTÁTIL AM FM",
-   "precio": 39000,
-   "descripcion": "Radio portátil (funciona con pilas AA) AM FM sintonización analógica",
-   "imagen": "img/d-rk3.jpg?v=0add060c"
   },
   {
    "id": "D-RP61USB",
@@ -458,15 +458,6 @@ window.CATALOGO = {
    "precio": 972000,
    "descripcion": "Notebook. Apertura de pantalla 180°. Incluye: cargador.",
    "imagen": "img/n-537.jpg?v=2a5ea5a6"
-  },
-  {
-   "id": "HS-USB-M200(STD)128G",
-   "categoria": "Electrónica",
-   "marca": "HIKSEMI",
-   "nombre": "Pendrive 128GB USB A 3.0",
-   "precio": 78000,
-   "descripcion": "Pendrive 128GB USB A 3.0",
-   "imagen": "img/hs-usb-m200-std-128g.jpg?v=b22f1f35"
   },
   {
    "id": "HS-USB-M200S 64G U3",
