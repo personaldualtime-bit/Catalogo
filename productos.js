@@ -86,7 +86,7 @@ window.CATALOGO = {
    "categoria": "AUDIO",
    "marca": "JBL",
    "nombre": "Parlante Bluetooth",
-   "precio": 170000,
+   "precio": 165000,
    "descripcion": "GO 5 Parlante Bluetooth v6.0 - 10hs de batería - IP68",
    "imagen": "img/jbl-go5.jpg?v=a7aca462"
   },
