@@ -352,15 +352,6 @@ window.CATALOGO = {
    "imagen": "img/d-rk7.jpg?v=a18b88bc"
   },
   {
-   "id": "D-RK3",
-   "categoria": "Electrónica",
-   "marca": "DAIHATSU",
-   "nombre": "RADIO PORTÁTIL AM FM",
-   "precio": 39000,
-   "descripcion": "Radio portátil (funciona con pilas AA) AM FM sintonización analógica",
-   "imagen": "img/d-rk3.jpg?v=0add060c"
-  },
-  {
    "id": "D-RP400",
    "categoria": "Electrónica",
    "marca": "DAIHATSU",
@@ -368,6 +359,15 @@ window.CATALOGO = {
    "precio": 78000,
    "descripcion": "Radio AM FM - Funciona con 4 pilas \"C\" o a 220V",
    "imagen": "img/d-rp400.jpg?v=23643d2d"
+  },
+  {
+   "id": "D-RK3",
+   "categoria": "Electrónica",
+   "marca": "DAIHATSU",
+   "nombre": "RADIO PORTÁTIL AM FM",
+   "precio": 39000,
+   "descripcion": "Radio portátil (funciona con pilas AA) AM FM sintonización analógica",
+   "imagen": "img/d-rk3.jpg?v=0add060c"
   },
   {
    "id": "D-RK9",
