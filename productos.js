@@ -64,6 +64,15 @@ window.CATALOGO = {
    "imagen": "img/jbl-wave-buds-2.jpg?v=228514be"
   },
   {
+   "id": "JBL FLIP7",
+   "categoria": "AUDIO",
+   "marca": "JBL",
+   "nombre": "Parlante Bluetooth",
+   "precio": 463000,
+   "descripcion": "FLIP 7 Parlante Bluetooth v5.4 - 16hs de batería - IP68",
+   "imagen": "img/jbl-flip7.jpg?v=fb4f92dc"
+  },
+  {
    "id": "JBL FLIP6",
    "categoria": "AUDIO",
    "marca": "JBL",
@@ -224,15 +233,6 @@ window.CATALOGO = {
    "precio": 175000,
    "descripcion": "TUNE 720BT Auriculares inalámbricos BT - 76 hs de batería - Conexión multipunto - Jack 3.5mm - Bluetooth v5.3",
    "imagen": "img/jbl-tune720bt.jpg?v=c7185122"
-  },
-  {
-   "id": "JBL FLIP7",
-   "categoria": "Electrónica",
-   "marca": "JBL",
-   "nombre": "Parlante Bluetooth",
-   "precio": 440000,
-   "descripcion": "FLIP 7 Parlante Bluetooth v5.4 - 16hs de batería - IP68",
-   "imagen": "img/jbl-flip7.jpg?v=fb4f92dc"
   },
   {
    "id": "MDP-VGA",
